@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Exclude dataset
+jm1.csv
+
+# Virtual environment
+.venv/
+
+# VS Code settings
+.vscode/
+
+# Sensitive information
+.env
+.streamlit/secrets.toml
